@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="chatGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Main chat bubble -->
+  <path d="M20 25 C20 15, 30 10, 45 10 L75 10 C85 10, 90 15, 90 25 L90 50 C90 60, 85 65, 75 65 L35 65 L20 75 Z" 
+        fill="url(#chatGradient)" 
+        stroke="none"/>
+  
+  <!-- Smaller chat bubble -->
+  <path d="M10 45 C10 40, 15 35, 25 35 L45 35 C50 35, 55 40, 55 45 L55 60 C55 65, 50 70, 45 70 L25 70 L10 80 Z" 
+        fill="rgba(255,255,255,0.9)" 
+        stroke="none"/>
+  
+  <!-- Chat dots in main bubble -->
+  <circle cx="35" cy="35" r="3" fill="white" opacity="0.9"/>
+  <circle cx="50" cy="35" r="3" fill="white" opacity="0.9"/>
+  <circle cx="65" cy="35" r="3" fill="white" opacity="0.9"/>
+  
+  <!-- Chat dots in smaller bubble -->
+  <circle cx="25" cy="52" r="2" fill="#667eea" opacity="0.8"/>
+  <circle cx="35" cy="52" r="2" fill="#667eea" opacity="0.8"/>
+</svg>
